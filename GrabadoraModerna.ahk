@@ -1488,7 +1488,7 @@ class Repro {
 ; ══════════════════════════ ACTUALIZACIONES ═══════════════════════════
 ; Cada tanto (se elige en Ajustes) mira en GitHub cuál es el último release del programa. Solo avisa: instalar lo decide cada uno.
 class Actualiza {
-    static web := "https://esqueletonbxapp.netlify.app/", api := "https://api.github.com/repos/", gh := "https://github.com/", via := 1, clave := "", cada := "abrir", est := "", nueva := "", nov := "", arch := "", falla := "", cuando := "", h := 0, t0 := 0, manual := false
+    static web := "https://esqueletonbx.github.io/", api := "https://api.github.com/repos/", gh := "https://github.com/", via := 1, clave := "", cada := "abrir", est := "", nueva := "", nov := "", arch := "", falla := "", cuando := "", h := 0, t0 := 0, manual := false
     static cadas := ["abrir", "hora", "dia", "semana", "nunca"], cadaT := ["Cada vez que lo abro", "Cada hora", "Una vez por día", "Una vez por semana", "Nunca"]
     static Repo => "EsqueletonBX/" RegExReplace(this.clave, "Modern[oa]$", "-$0")       ; Calculadora-Moderna, Bloc-Moderno, Grabadora-Moderna
     static Cfg => App.dir "\config.ini"
@@ -3487,6 +3487,10 @@ class App {
         , "p.ant", "Marca anterior, o el principio", "p.sig", "Marca siguiente", "p.atr", "Atrasar (←)", "p.ade", "Adelantar (→)", "p.play", "Reproducir o pausar (Espacio)", "z.mas", "Acercar (rueda del mouse)", "z.men", "Alejar", "g.mar", "Marcar este momento (M)", "g.pau", "Pausar o seguir (Espacio)", "g.det", "Detener y guardar (Ctrl+R)", "g.des", "Descartar"
         , "grabar", "Ctrl+R"), gAy := 0
     static sueltos := 0                                     ; movimientos seguidos con el botón suelto (ver MMueve)
+    static AyudaX(x, w) {                                   ; que el cartelito no se salga de la pantalla (a la derecha quedaba cortado)
+        m := DllCall("MonitorFromWindow", "ptr", this.hwnd, "uint", 2, "ptr"), mi := Buffer(40, 0), NumPut("uint", 40, mi), DllCall("GetMonitorInfoW", "ptr", m, "ptr", mi)
+        return Max(NumGet(mi, 4, "int") + 4, Min(x, NumGet(mi, 12, "int") - w - 4))
+    }
     static Ayuda(ver := 1) {                                ; cartelito con el nombre del botón
         if this.gAy
             this.gAy.Destroy(), this.gAy := 0
@@ -3498,7 +3502,7 @@ class App {
         dc := DllCall("GetDC", "ptr", 0, "ptr"), sis := DllCall("GetDeviceCaps", "ptr", dc, "int", 90), DllCall("ReleaseDC", "ptr", 0, "ptr", dc)
         g.SetFont("s" Round(12.5 * k * 72 / sis, 1) " c" (P.oscuro ? "F2F2F2" : "1B1B1B"), "Segoe UI"), g.Add("Text", "x0 y0 w" w " h" h " Center 0x200", t)
         b := Buffer(8), NumPut("int", Round((r[1] + r[3] / 2) * k) - w // 2, "int", Round(r[2] > 300 ? (r[2] - 38) * k : (r[2] + r[4] + 6) * k), b), DllCall("ClientToScreen", "ptr", this.hwnd, "ptr", b)
-        Tema.Dwm(g.Hwnd, 33, 3), Tema.Dwm(g.Hwnd, 20, P.oscuro), g.Show("NA x" Max(0, NumGet(b, 0, "int")) " y" NumGet(b, 4, "int") " w" w " h" h)
+        Tema.Dwm(g.Hwnd, 33, 3), Tema.Dwm(g.Hwnd, 20, P.oscuro), g.Show("NA x" this.AyudaX(NumGet(b, 0, "int"), w) " y" NumGet(b, 4, "int") " w" w " h" h)
     }
     static Busca(x, y) {
         i := this.hits.Length
@@ -3655,7 +3659,9 @@ class App {
     ; imagen, y se ve toda blanca. Se la tapa desde que empieza a volver hasta que ya está dibujada.
     static tapaVuelta := false, fDestapa := "", fTermina := "", tVuelta := 0, planB := true
     static TaparVuelta() {
-        this.tapaVuelta := true, this.Cubre(true), this.tVuelta := A_TickCount
+        ; ya no se esconde (cloak): la barra de tareas sacaba el ícono un instante. Con el fondo oscuro
+        ; de la clase alcanza; acá solo se fuerza a dibujar todo apenas vuelve.
+        this.tapaVuelta := true, this.tVuelta := A_TickCount
         this.Registro("vuelve de minimizada: tapada")
         if !this.fDestapa
             this.fDestapa := ObjBindMethod(this, "Destapa", "seguridad")
