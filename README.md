@@ -62,11 +62,11 @@ No. Los programas están hechos con AutoHotkey 2.0.35 y compilados a .exe, así 
 
 **El navegador o Windows me muestra una advertencia**
 
-Pasa con programas nuevos que no tienen una firma digital paga. En Edge, abrí los tres puntos de la descarga y elegí «Conservar». Si aparece «Windows protegió su PC», tocá «Más información» y «Ejecutar de todas formas». Hacelo solo si lo bajaste de esta página o de los repositorios de EsqueletonBX en GitHub.
+Pasa con programas nuevos que no tienen una firma digital paga. En Edge, abrí los tres puntos de la descarga y elegí «Conservar». Si aparece «Windows protegió su PC», tocá «Más información» y «Ejecutar de todas formas». Hacelo solo si lo bajaste de esqueletonbx.github.io o de los repositorios de EsqueletonBX en GitHub.
 
 **¿Cómo se actualizan?**
 
-Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La instalás cuando quieras, con un botón. En Ajustes podés cambiar cada cuánto se busca: cada hora, una vez por día, una vez por semana o nunca. Si tenés una versión anterior a Calculadora 2.2.2, Bloc 1.4.2 o Grabadora 1.1.2 y dice que la descarga llegó incompleta, bajá el instalador de esta página y abrilo encima: se arregla solo esa vez.
+Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La instalás cuando quieras, con un botón. En Ajustes podés cambiar cada cuánto se busca: cada hora, una vez por día, una vez por semana o nunca. Si tenés una versión anterior a Calculadora 2.2.2, Bloc 1.4.2 o Grabadora 1.1.2 y dice que la descarga llegó incompleta, bajá el instalador de esqueletonbx.github.io y abrilo encima: se arregla solo esa vez.
 
 **¿Qué datos envían?**
 
@@ -82,11 +82,15 @@ Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos
 
 **¿Combinan con rustyfiles?**
 
-Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres: Mica, Mica Alt, Acrílico, Sólido y HyperGlass. El HyperGlass tiene los mismos ajustes que rustyfiles y puede usar el vidrio de Windows o uno propio que deja ver en vivo lo que hay detrás. Son proyectos distintos: rustyfiles lo hace otro autor.
+Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres: Mica, Mica Alt, Acrílico, Sólido y HyperGlass. El HyperGlass se inspiró en el de rustyfiles y puede usar el vidrio de Windows o uno propio que deja ver en vivo lo que hay detrás. Son proyectos distintos: rustyfiles lo hace otro autor.
 
 **¿Cómo los desinstalo?**
 
 Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
+
+## Firma y privacidad
+
+[Code signing policy (política de firma)](https://esqueletonbx.github.io/firma.html) · [Política de privacidad](https://esqueletonbx.github.io/privacidad.html)
 
 ## Los otros programas
 
