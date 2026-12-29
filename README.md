@@ -29,11 +29,11 @@ Para recortar, arrastrás los bordes. La rueda del mouse acerca la onda.
 
 ## Qué podés cambiar en Ajustes
 
-Las capturas están en tema oscuro con el color celeste, pero cada uno lo deja a su gusto. Ajustes se abre con el botón de arriba a la derecha.
+Las capturas están en tema oscuro con el color rubí, pero cada uno lo deja a su gusto. Ajustes se abre con el botón de arriba a la derecha.
 
 - **Grabación.** Formato y calidad, mono o estéreo, cuenta regresiva, detenerse sola, saltear silencios y Ctrl+Alt+G para grabar desde cualquier programa.
 - **Archivos y reproducción.** La carpeta donde se guardan, abrir la grabación al terminar, cuánto saltan atrasar y adelantar, y siempre visible.
-- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los siete que trae (celeste, menta, violeta, rosa, naranja, rojo y amarillo). Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el color de fondo y el origen del efecto.
+- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los catorce que trae. Cada programa empieza con su propio color, el mismo de su página. Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el color de fondo y el origen del efecto.
 - **Tamaño y letra.** El tamaño de la interfaz, la letra de los menús nítida o suave, y las animaciones.
 - **Idioma y actualizaciones.** Español o inglés, y cada cuánto busca una versión nueva.
 
@@ -90,7 +90,7 @@ Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
 
 ## Firma y privacidad
 
-[Code signing policy (política de firma)](https://esqueletonbx.github.io/firma.html) · [Política de privacidad](https://esqueletonbx.github.io/privacidad.html)
+[Firma digital](https://esqueletonbx.github.io/firma.html) · [Política de privacidad](https://esqueletonbx.github.io/privacidad.html)
 
 ## Los otros programas
 
