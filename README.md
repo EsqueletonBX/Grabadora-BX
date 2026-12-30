@@ -98,5 +98,7 @@ Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
 - [Bloc BX](https://github.com/EsqueletonBX/Bloc-BX): alternativa al Bloc de notas de Windows
 - [Ejecutar BX](https://github.com/EsqueletonBX/Ejecutar-BX): alternativa al Ejecutar de Windows
 - [Reloj BX](https://github.com/EsqueletonBX/Reloj-BX): alternativa al Reloj de Windows
+- [Reproductor BX](https://github.com/EsqueletonBX/Reproductor-BX): alternativa al Reproductor multimedia de Windows
+- [Tiempo BX](https://github.com/EsqueletonBX/Tiempo-BX): alternativa a El Tiempo de Windows
 
 Hecho por mí (EsqueletonBX) con AutoHotkey 2.0.35.
