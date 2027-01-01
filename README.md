@@ -33,8 +33,8 @@ Las capturas están en tema oscuro con el color rubí, pero cada uno lo deja a s
 
 - **Grabación.** Formato y calidad, mono o estéreo, cuenta regresiva, detenerse sola, saltear silencios y Ctrl+Alt+G para grabar desde cualquier programa.
 - **Archivos y reproducción.** La carpeta donde se guardan, abrir la grabación al terminar, cuánto saltan atrasar y adelantar, y siempre visible.
-- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los catorce que trae. Cada programa empieza con su propio color, el mismo de su página. Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el color de fondo y el origen del efecto.
-- **Tamaño y letra.** El tamaño de la interfaz, la letra de los menús nítida o suave, y las animaciones.
+- **Apariencia.** Tema oscuro, claro o el de Windows. Color de acento: el de Windows o uno de los catorce que trae. Cada programa empieza con su propio color, el mismo de su página. Material de la ventana: Mica, Mica Alt, Acrílico, Sólido o HyperGlass, con su transparencia, el tono del fondo y el origen del efecto.
+- **Tamaño y letra.** El tamaño de la interfaz, la letra de los menús nítida o suave, la letra más gruesa y qué tan gruesa (semi negrita, negrita o extra negrita), el tamaño de la letra y las animaciones.
 - **Idioma y actualizaciones.** Español o inglés, y cada cuánto busca una versión nueva.
 
 ## Cómo se instala
